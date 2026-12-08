@@ -116,7 +116,7 @@
   function start() {
     if (!navigator.onLine) { $('msg').textContent = '인터넷에 연결되어 있지 않아요. 연결되면 자동으로 열려요.'; return; }
     $('msg').textContent = '여는 중이에요. 처음에는 몇 초 걸릴 수 있어요.';
-    app.src = SITE;
+    app.src = SITE + (SITE.indexOf('?') < 0 ? '?' : '&') + 'app=1';
   }
   app.addEventListener('load', function () {
     if (!app.getAttribute('src')) return;
